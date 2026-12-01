@@ -4,7 +4,6 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 public class Loan {
-
     private long id;
     private int bookId;
     private String userId;
